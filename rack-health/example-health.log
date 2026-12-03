@@ -1,0 +1,19 @@
+EXAMPLE OUTPUT FROM SIMULATED HARDWARE AND NETWORK READINGS
+Rack server health check | 2026-12-03T14:50:34+00:00 | rack-example-01
+Log: /var/log/rack-health/rack-example-01.log
+[INFO] Motherboard inventory - Example Server Systems R16. BIOS 2.1.
+[PASS] BMC chassis status - No active faults among 5 reported flags.
+[PASS] CPU smoke check - 1 MiB hash verified in 0.0 ms. Allowed logical CPUs 16, online CPU list 0-15, 1-minute load 0.24.
+[PASS] RAM availability - 50.00 GiB available of 64.00 GiB (78.1%). Swap used 0.00 GiB.
+[PASS] RAM pattern check - Two patterns verified in an 8 MiB buffer.
+[PASS] ECC memory mc0 - Corrected 0, uncorrected 0.
+[PASS] Filesystem / - 305.18 GiB available (80.0%), 23900000 free inodes. Mounted read-write.
+[PASS] Filesystem /srv/data archive - 305.18 GiB available (80.0%), 23900000 free inodes. Mounted read-write.
+[PASS] Linux RAID md0 - Degraded members 0.
+[PASS] SMART /dev/sda - Health status passed. Temperature 35 °C.
+[PASS] SMART /dev/nvme0n1 - Health status passed. Temperature 35 °C.
+[PASS] Temperature coretemp/hwmon0/Package id 0 - 47.0 °C. warn 85.0 °C, critical 95.0 °C
+[PASS] Network link eno1 - Up. 10000 Mb/s negotiated.
+[PASS] Internet HTTPS - example.com returned HTTP 200 in 38 ms.
+[PASS] Internet download speed - 87.4 Mb/s from files.example.net. Sample size 2 MiB. Minimum 20 Mb/s.
+Overall: PASS  PASS=14  WARN=0  FAIL=0  SKIP=0  INFO=1
